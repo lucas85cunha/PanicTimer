@@ -1,0 +1,20 @@
+# Gradle e Build
+.gradle/
+build/
+app/build/
+
+# IDE - Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.out
+
+# Configurações locais (Caminhos do SDK no seu Fedora)
+local.properties
+
+# Sistema e Logs
+.DS_Store
+*.log
+captures/
+.cxx/
+.externalNativeBuild/
